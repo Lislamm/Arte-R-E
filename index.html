@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Básico -->
+  <title>Arte R&E | Artes Plásticas, Escultura y Relieves</title>
+  <meta name="description" content="Obras originales de Arte R&E: pintura en lienzo, escultura en madera y barro, y murales en relieve realistas de madera o cemento. Cotiza y adquiere piezas únicas." />
+  <meta name="keywords" content="Arte R&E, artes plásticas, escultura en madera, escultura en barro, murales en relieve, pintura, artista plástico" />
+  <meta name="author" content="Arte R&E" />
+
+  <!-- Open Graph (Para que salga tu logo al enviar el link por WhatsApp / Redes) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arte R&E | Artes Plásticas, Escultura y Relieves" />
+  <meta property="og:description" content="Pintura, escultura en madera y barro, y relieves realistas en pared. Explora la galería con precios y contáctanos por WhatsApp." />
+  <!-- IMPORTANTE: Cuando subas tu web a un hosting, pon aquí el enlace completo (ej. https://tudominio.com/assets/logo-arte-re.jpg) -->
+  <meta property="og:image" content="assets/logo-arte-re.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/logo-arte-re.jpg" />
+
+  <!-- Fuente moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #0e0c0a;
+      --glass-bg: rgba(255, 255, 255, 0.06);
+      --glass-bg-hover: rgba(255, 255, 255, 0.11);
+      --glass-border: rgba(255, 255, 255, 0.16);
+      --glass-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      --accent-wood: #c48a52;
+      --accent-stone: #a9b2ba;
+      --accent-clay: #b85c38;
+      --text-main: #f5f2ed;
+      --text-muted: #c2bbb2;
+      --whatsapp: #25d366;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Fondo Liquid Glass animado */
+    .liquid-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      background: radial-gradient(circle at 20% 20%, #1c1612 0%, #0e0c0a 60%, #080706 100%);
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.45;
+      animation: floatBlob 18s ease-in-out infinite alternate;
+    }
+
+    .blob-1 {
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, var(--accent-wood), transparent 70%);
+      top: -120px;
+      left: -100px;
+    }
+
+    .blob-2 {
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, var(--accent-stone), transparent 70%);
+      bottom: 10%;
+      right: -120px;
+      animation-delay: -5s;
+      opacity: 0.3;
+    }
+
+    .blob-3 {
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, var(--accent-clay), transparent 70%);
+      top: 45%;
+      left: 35%;
+      animation-delay: -9s;
+      opacity: 0.25;
+    }
+
+    @keyframes floatBlob {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(60px, -40px) scale(1.12); }
+      100% { transform: translate(-40px, 50px) scale(0.95); }
+    }
+
+    /* Utilidad Glassmorphism */
+    .glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+    }
+
+    /* Navegación */
+    header {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1160px, 92%);
+      z-index: 100;
+      border-radius: 999px;
+      padding: 10px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--glass-border);
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-wood);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Secciones */
+    section {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+      padding: 96px 0 40px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto 44px;
+      font-size: 1rem;
+    }
+
+    /* 1. Inicio (Hero) */
+    #inicio {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 40px;
+      padding-top: 120px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-wood);
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1.12;
+      margin-bottom: 18px;
+    }
+
+    .hero-title span {
+      color: var(--accent-wood);
+    }
+
+    .hero-text {
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      margin-bottom: 30px;
+      max-width: 540px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-wood), #9e6835);
+      color: #fff;
+      box-shadow: 0 10px 25px rgba(196, 138, 82, 0.3);
+    }
+
+    .btn-glass {
+      background: var(--glass-bg);
+      color: var(--text-main);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25d366, #1da851);
+      color: #06210f;
+    }
+
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+    }
+
+    .logo-card {
+      padding: 28px;
+      border-radius: 32px;
+      text-align: center;
+      max-width: 380px;
+      width: 100%;
+    }
+
+    .logo-card img {
+      width: 100%;
+      border-radius: 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    /* 2. Servicios */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      padding: 30px;
+      border-radius: 26px;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      background: var(--glass-bg-hover);
+    }
+
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      color: var(--accent-wood);
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* 3. Sobre Nosotros */
+    .about-card {
+      padding: 40px;
+      border-radius: 30px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .stat-box {
+      padding: 20px;
+      border-radius: 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.8rem;
+      color: var(--accent-wood);
+      font-family: 'Playfair Display', serif;
+    }
+
+    .stat-box span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* 4. Galería con Precios */
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      color: var(--text-muted);
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.9rem;
+      transition: all 0.25s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent-wood);
+      color: #fff;
+      border-color: var(--accent-wood);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .art-card {
+      border-radius: 24px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease;
+    }
+
+    .art-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .art-img-wrap {
+      position: relative;
+      height: 230px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .art-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .art-card:hover .art-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    .price-tag {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(14, 12, 10, 0.78);
+      backdrop-filter: blur(8px);
+      color: #ffd7a8;
+      border: 1px solid rgba(196, 138, 82, 0.55);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .art-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .art-category {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-stone);
+      margin-bottom: 6px;
+    }
+
+    .art-body h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .art-body p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .art-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .art-price-inline {
+      font-weight: 700;
+      color: var(--accent-wood);
+      font-size: 1.05rem;
+    }
+
+    .btn-sm {
+      padding: 8px 16px;
+      font-size: 0.85rem;
+    }
+
+    /* 5. Contacto */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 28px;
+    }
+
+    .contact-info,
+    .contact-form {
+      padding: 34px;
+      border-radius: 28px;
+    }
+
+    .contact-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      margin-bottom: 14px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .social-pill {
+      padding: 9px 16px;
+      border-radius: 999px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.9rem;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.05);
+      transition: background 0.25s ease;
+    }
+
+    .social-pill:hover {
+      background: var(--accent-wood);
+      border-color: var(--accent-wood);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--glass-border);
+      background: rgba(0, 0, 0, 0.28);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.25s ease;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent-wood);
+    }
+
+    /* Botón flotante de WhatsApp */
+    .wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      color: #06210f;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      font-size: 1.6rem;
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.45);
+      z-index: 99;
+      transition: transform 0.25s ease;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* Lightbox Modal */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-content {
+      max-width: 780px;
+      width: 100%;
+      border-radius: 26px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .modal-content img {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-info {
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(0, 0, 0, 0.65);
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px 30px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Responsivo */
+    @media (max-width: 860px) {
+      #inicio,
+      .about-card,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        padding: 18px 24px;
+        border-radius: 22px;
+        background: rgba(18, 15, 12, 0.94);
+        border: 1px solid var(--glass-border);
+        display: none;
+      }
+
+      nav.show {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fondo animado Liquid Glass -->
+  <div class="liquid-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Barra de Navegación -->
+  <header class="glass">
+    <a href="#inicio" class="brand">
+      <img src="assets/logo-arte-re.jpg" alt="Logo Arte R&E" onerror="this.style.display='none'" />
+      <span>Arte R&E</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="navMenu">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Sobre Nosotros</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- 1. INICIO -->
+  <section id="inicio">
+    <div>
+      <span class="hero-badge glass">Artes Plásticas • Escultura • Relieves</span>
+      <h1 class="hero-title">Damos vida a la <span>madera, el barro</span> y la pared.</h1>
+      <p class="hero-text">
+        En <strong>Arte R&E</strong> transformamos espacios con pintura artística, esculturas talladas a mano y murales en relieve hiperrealistas hechos en madera o cemento.
+      </p>
+      <div class="btn-group">
+        <a href="#galeria" class="btn btn-primary">Ver Galería y Precios</a>
+        <a href="#contacto" class="btn btn-glass">Solicitar Obra a Medida</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="logo-card glass">
+        <img src="galeria/logo-arte-re.jpg" alt="Logo oficial Arte R&E" />
+        <h3>Arte R&E</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">Obras únicas hechas a mano con textura y realismo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SERVICIOS -->
+  <section id="servicios">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <p class="section-subtitle">Cada pieza se crea combinando técnicas clásicas y acabados de alta durabilidad.</p>
+    <div class="services-grid">
+      <article class="service-card glass">
+        <div class="service-icon">🎨</div>
+        <h3>Pintura Artística</h3>
+        <p>Cuadros originales sobre lienzo y madera en acrílico u óleo, adaptados al estilo y paleta de tu espacio.</p>
+      </article>
+      <article class="service-card glass">
+        <div class="service-icon">🪵</div>
+        <h3>Escultura en Madera y Barro</h3>
+        <p>Talla artesanal en madera maciza y modelado en barro o arcilla para piezas decorativas y de colección.</p>
+      </article>
+      <article class="service-card glass">
+        <div class="service-icon">🧱</div>
+        <h3>Relieves en Pared</h3>
+        <p>Bajorrelieves y altorrelieves realistas esculpidos directamente en cemento, yeso o paneles de madera.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. SOBRE NOSOTROS -->
+  <section id="nosotros">
+    <div class="about-card glass">
+      <div>
+        <h2 class="section-title" style="text-align: left;">Sobre Arte R&E</h2>
+        <p style="color: var(--text-muted); margin-bottom: 16px;">
+          Somos los hermanos Reinier y Enier Batista artistas plásticos multidisciplinarios apasionados por la materia real. Con más de 10 años de experiencia. No solo pintamos cuadros: esculpimos volúmenes en madera, modelamos el barro y convertimos muros simples en relieves que parecen cobrar vida.
+        </p>
+        <p style="color: var(--text-muted);">
+          Trabajamos por encargo para hogares, negocios, hoteles y coleccionistas que buscan una pieza irrepetible.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <strong>+10</strong>
+          <span>Años de oficio</span>
+        </div>
+        <div class="stat-box">
+          <strong>100%</strong>
+          <span>Hecho a mano</span>
+        </div>
+        <div class="stat-box">
+          <strong>3</strong>
+          <span>Disciplinas clave</span>
+        </div>
+        <div class="stat-box">
+          <strong>A Medida</strong>
+          <span>Diseños únicos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALERÍA CON PRECIOS -->
+  <section id="galeria">
+    <h2 class="section-title">Galería de Obras</h2>
+    <p class="section-subtitle">Explora las piezas disponibles y consulta su precio. Toca cualquier obra para ampliarla o pedirla por WhatsApp.</p>
+
+        <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="Todas">Todas</button>
+      <button class="filter-btn" data-filter="Pintura">Pintura</button>
+      <button class="filter-btn" data-filter="Escultura">Escultura</button>
+      <button class="filter-btn" data-filter="Relieves">Relieves</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
+  <!-- 5. CONTACTO -->
+  <section id="contacto">
+    <h2 class="section-title">Contacto</h2>
+    <p class="section-subtitle">¿Te interesa una obra de la galería o quieres encargar un relieve o escultura personalizada? Escríbenos.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info glass">
+        <h3>Hablemos de tu proyecto</h3>
+        <p style="color: var(--text-muted); margin-bottom: 22px;">
+          Envíanos un mensaje directo por WhatsApp para cotizar medidas, tiempos de entrega y envíos, o síguenos en nuestras redes sociales.
+        </p>
+        <a id="directWaBtn" href="#" target="_blank" class="btn btn-whatsapp">
+          💬 Escribir por WhatsApp
+        </a>
+
+        <div class="social-links">
+          <a href="https://instagram.com/" target="_blank" class="social-pill">Instagram</a>
+          <a href="https://facebook.com/" target="_blank" class="social-pill">Facebook</a>
+          <a href="https://tiktok.com/" target="_blank" class="social-pill">TikTok</a>
+        </div>
+      </div>
+
+      <form class="contact-form glass" id="contactForm">
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" required placeholder="Ej. Carlos Pérez" />
+        </div>
+        <div class="form-group">
+          <label for="interes">Obra o servicio de interés</label>
+          <input type="text" id="interes" required placeholder="Ej. Relieve en pared de cemento" />
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Cuéntanos los detalles (medidas, idea, ubicación)</label>
+          <textarea id="mensaje" rows="4" required placeholder="Escribe tu consulta aquí..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+          Enviar consulta por WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Arte R&E • Artes Plásticas, Escultura y Relieves. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a id="floatWaBtn" href="#" target="_blank" class="wa-float" aria-label="Contactar por WhatsApp">💬</a>
+
+  <!-- Modal Lightbox -->
+  <div class="modal" id="artModal">
+    <div class="modal-content glass">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-info">
+        <div>
+          <h3 id="modalTitle" style="font-family: 'Playfair Display', serif;"></h3>
+          <span id="modalPrice" style="color: var(--accent-wood); font-weight: 700;"></span>
+        </div>
+        <a id="modalWa" href="#" target="_blank" class="btn btn-whatsapp btn-sm">Me interesa esta obra</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================
+    // CONFIGURACIÓN PRINCIPAL (Edita estos datos en VS Code)
+    // =========================================================
+    const WHATSAPP_NUMERO = "54159614"; // Pon tu número con código de país, sin + ni espacios
+
+    const OBRAS = [
+      {
+        titulo: "Relieve Corteza Real",
+        categoria: "Relieves",
+        tecnica: "Cemento escultórico sobre muro • 180 x 120 cm",
+        precio: "$480 USD",
+        imagen: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        titulo: "Talla en Cedro Ancestral",
+        categoria: "Escultura",
+        tecnica: "Madera maciza tallada a mano • 65 cm de alto",
+        precio: "$320 USD",
+        imagen: "https://images.unsplash.com/photo-1544531586-fde5298cdd40?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        titulo: "Atardecer en Óleo",
+        categoria: "Pintura",
+        tecnica: "Óleo sobre lienzo • 90 x 70 cm",
+        precio: "$250 USD",
+        imagen: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        titulo: "Vasija Orgánica de Barro",
+        categoria: "Escultura",
+        tecnica: "Barro modelado y cocido • 45 cm de alto",
+        precio: "$140 USD",
+        imagen: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        titulo: "Mural Altorrelieve Madera",
+        categoria: "Relieves",
+        tecnica: "Paneles de madera esculpida • 150 x 90 cm",
+        precio: "$550 USD",
+        imagen: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        titulo: "Textura y Oro",
+        categoria: "Pintura",
+        tecnica: "Acrílico con relieve sobre lienzo • 100 x 80 cm",
+        precio: "$290 USD",
+        imagen: "https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    // =========================================================
+    // LÓGICA DE LA PÁGINA
+    // =========================================================
+    const galleryGrid = document.getElementById("galleryGrid");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const modal = document.getElementById("artModal");
+    const modalImg = document.getElementById("modalImg");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalPrice = document.getElementById("modalPrice");
+    const modalWa = document.getElementById("modalWa");
+    const modalClose = document.getElementById("modalClose");
+
+    const buildWaLink = (text) => `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(text)}`;
+
+    document.getElementById("directWaBtn").href = buildWaLink("Hola Arte R&E, quisiera información sobre sus obras y servicios.");
+    document.getElementById("floatWaBtn").href = buildWaLink("Hola Arte R&E, vengo desde su página web.");
+
+    function renderObras(filtro = "Todas") {
+      const lista = filtro === "Todas" ? OBRAS : OBRAS.filter(o => o.categoria === filtro);
+      galleryGrid.innerHTML = lista.map((obra, index) => {
+        const waText = `Hola Arte R&E, me interesa la obra "${obra.titulo}" (${obra.precio}). ¿Está disponible?`;
+        return `
+          <article class="art-card glass">
+            <div class="art-img-wrap" onclick="abrirModal(${OBRAS.indexOf(obra)})">
+              <img src="${obra.imagen}" alt="${obra.titulo}" loading="lazy" />
+              <span class="price-tag">${obra.precio}</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">${obra.categoria}</span>
+              <h3>${obra.titulo}</h3>
+              <p>${obra.tecnica}</p>
+              <div class="art-footer">
+                <span class="art-price-inline">${obra.precio}</span>
+                <a href="${buildWaLink(waText)}" target="_blank" class="btn btn-whatsapp btn-sm">Consultar</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function abrirModal(index) {
+      const obra = OBRAS[index];
+      modalImg.src = obra.imagen;
+      modalImg.alt = obra.titulo;
+      modalTitle.textContent = obra.titulo;
+      modalPrice.textContent = `${obra.precio} • ${obra.tecnica}`;
+      modalWa.href = buildWaLink(`Hola Arte R&E, me interesa la obra "${obra.titulo}" con precio ${obra.precio}.`);
+      modal.classList.add("open");
+    }
+
+    modalClose.addEventListener("click", () => modal.classList.remove("open"));
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("open"); });
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderObras(btn.dataset.filter);
+      });
+    });
+
+    // Formulario de contacto -> WhatsApp
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value.trim();
+      const interes = document.getElementById("interes").value.trim();
+      const mensaje = document.getElementById("mensaje").value.trim();
+      const texto = `Hola Arte R&E, soy ${nombre}.\nInterés: ${interes}\nMensaje: ${mensaje}`;
+      window.open(buildWaLink(texto), "_blank");
+    });
+
+    // Menú móvil
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      document.getElementById("navMenu").classList.toggle("show");
+    });
+
+    renderObras();
+  </script>
+</body>
+</html>
